@@ -1,3 +1,3 @@
-QQ文件读取
-合并转发展开
-好感度系统
+affinity_system
+merge_forward_expand
+qq_file_read
