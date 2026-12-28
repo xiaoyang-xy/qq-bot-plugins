@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "downloads": {
+    "affinity_system": 0,
+    "board_games": 0,
+    "merge_forward_expand": 0,
+    "qq_card_read": 0,
+    "qq_file_read": 0,
+    "qq_voice_listen": 0
+  },
+  "updated": ""
+}
