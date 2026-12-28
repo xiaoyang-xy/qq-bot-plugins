@@ -1,3 +1,6 @@
 affinity_system
+board_games
 merge_forward_expand
+qq_card_read
 qq_file_read
+qq_voice_listen
