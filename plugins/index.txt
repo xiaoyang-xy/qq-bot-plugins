@@ -1,6 +1,11 @@
 affinity_system
 board_games
+cross_chat_gossip
+group_image_repost
+memory_palace
 merge_forward_expand
 qq_card_read
 qq_file_read
 qq_voice_listen
+real_at
+self_wake
