@@ -1,0 +1,11 @@
+affinity_system=好感度系统
+board_games=群友棋局
+cross_chat_gossip=跨会话聊资
+group_image_repost=群图转发
+memory_palace=记忆宫殿
+merge_forward_expand=合并转发展开
+qq_card_read=卡片链接阅读
+qq_file_read=QQ文件读取
+qq_voice_listen=QQ 语音识别
+real_at=真 @ 提醒
+self_wake=自主唤醒
